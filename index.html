@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investor Outreach — Final Clean Division</title>
+<style>
+  :root{
+    --bg:#0f1115;
+    --panel:#171a21;
+    --panel-2:#1e222b;
+    --border:#2a2f3a;
+    --text:#e8eaed;
+    --muted:#9aa3b2;
+    --accent:#4f8cff;
+    --accent-soft:#1c2a44;
+    --good:#3ecf8e;
+    --warn:#e0a63b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+    padding:24px;
+  }
+  .wrap{max-width:1000px;margin:0 auto;}
+  h1{font-size:1.5rem;margin:0 0 4px;}
+  .sub{color:var(--muted);margin:0 0 24px;font-size:0.95rem;}
+  .card{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:20px;
+  }
+  .card h2{font-size:1.05rem;margin:0 0 12px;}
+  .note{
+    background:var(--accent-soft);
+    border:1px solid var(--accent);
+    border-radius:8px;
+    padding:12px 14px;
+    font-size:0.88rem;
+    color:var(--text);
+    margin-bottom:20px;
+  }
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:0.85rem;
+  }
+  th,td{
+    text-align:left;
+    padding:10px 8px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  th{
+    color:var(--muted);
+    font-weight:600;
+    font-size:0.75rem;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+  }
+  tr:last-child td{border-bottom:none;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .tag{
+    display:inline-block;
+    padding:2px 8px;
+    border-radius:999px;
+    font-size:0.72rem;
+    font-weight:600;
+  }
+  .tag-fit{background:rgba(62,207,142,0.15);color:var(--good);}
+  .tag-poor{background:rgba(224,166,59,0.15);color:var(--warn);}
+  label{display:block;font-size:0.8rem;color:var(--muted);margin:12px 0 4px;}
+  input,textarea{
+    width:100%;
+    background:var(--panel-2);
+    border:1px solid var(--border);
+    border-radius:6px;
+    color:var(--text);
+    padding:10px;
+    font-family:inherit;
+    font-size:0.9rem;
+  }
+  textarea{min-height:220px;resize:vertical;}
+  .row{display:flex;gap:12px;}
+  .row > div{flex:1;}
+  button{
+    margin-top:16px;
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    padding:10px 18px;
+    font-size:0.9rem;
+    font-weight:600;
+    cursor:pointer;
+  }
+  button:hover{opacity:0.9;}
+  .hint{color:var(--muted);font-size:0.78rem;margin-top:10px;}
+  ol{padding-left:20px;font-size:0.9rem;}
+  ol li{margin-bottom:10px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Investor Outreach</h1>
+  <p class="sub">Prospect list, fit notes, and outreach templates — Final Clean Division</p>
+
+  <div class="note">
+    <strong>Fit check:</strong> Most Atlanta angel/VC groups (Atlanta Technology Angels, Valor Ventures, Tech Square Ventures, BIP Ventures) fund high-growth tech/SaaS startups, not local service companies — they're listed here for completeness but are a long shot for a cleaning business. The rows tagged <span class="tag tag-fit">Better fit</span> are more realistic: small-business-focused angel networks, HNWIs who like cash-flowing operating businesses, and non-equity capital sources.
+  </div>
+
+  <div class="card">
+    <h2>Prospect Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:16%">Name / Group</th>
+          <th style="width:12%">Type</th>
+          <th style="width:26%">Focus</th>
+          <th style="width:12%">Fit</th>
+          <th style="width:14%">Contact</th>
+          <th style="width:20%">Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fayette Investor Network (FIN)</td>
+          <td>New angel network</td>
+          <td>Local startups &amp; small businesses, Fayette County / Southside Atlanta</td>
+          <td><span class="tag tag-fit">Better fit</span></td>
+          <td><a href="https://thecitizen.com/2026/03/30/fayette-county-launches-first-ever-angel-investor-network-to-fuel-local-innovation-and-economic-growth/" target="_blank">Coverage</a></td>
+          <td>Launched Mar 2026, explicitly includes small businesses, not just tech. Run through Fayette Chamber of Commerce.</td>
+        </tr>
+        <tr>
+          <td>Kugarand Capital Holdings (Karen Rands)</td>
+          <td>Angel investing educator / connector</td>
+          <td>Investor education, small-business capital access, Georgia</td>
+          <td><span class="tag tag-fit">Better fit</span></td>
+          <td>Search "Karen Rands Kugarand"</td>
+          <td>Founder of FIN above; runs investor-readiness coaching. Good first call to learn who's realistically fundable.</td>
+        </tr>
+        <tr>
+          <td>Invest Atlanta</td>
+          <td>City economic development agency</td>
+          <td>Small business loans, incentive programs, City of Atlanta</td>
+          <td><span class="tag tag-fit">Better fit</span></td>
+          <td><a href="https://www.investatlanta.com" target="_blank">investatlanta.com</a></td>
+          <td>Not equity investors — but runs loan funds (e.g. small-dollar loans for local businesses). Worth a call regardless.</td>
+        </tr>
+        <tr>
+          <td>Angel Investment Network (Georgia)</td>
+          <td>Online matching platform</td>
+          <td>Local entrepreneurs across all sectors, GA-focused</td>
+          <td><span class="tag tag-fit">Better fit</span></td>
+          <td><a href="https://www.angelinvestmentnetwork.us/angel-investors-georgia" target="_blank">angelinvestmentnetwork.us</a></td>
+          <td>Post a listing; sector-agnostic, so a service business isn't automatically screened out like it would be at a tech-only group.</td>
+        </tr>
+        <tr>
+          <td>Atlanta Technology Angels</td>
+          <td>Formal angel group</td>
+          <td>Early-stage technology companies, Georgia</td>
+          <td><span class="tag tag-poor">Long shot</span></td>
+          <td><a href="https://angelatlanta.com" target="_blank">angelatlanta.com</a></td>
+          <td>Tech-only mandate since 1998. Skip unless you're pitching a tech-enabled angle (e.g. proprietary scheduling/ops software).</td>
+        </tr>
+        <tr>
+          <td>Gwinnett Angels</td>
+          <td>Formal angel group</td>
+          <td>Early-stage technology companies, Gwinnett/metro Atlanta</td>
+          <td><span class="tag tag-poor">Long shot</span></td>
+          <td>Paired w/ Atlanta Technology Angels</td>
+          <td>Same tech-only screen as ATA.</td>
+        </tr>
+        <tr>
+          <td>Valor Ventures</td>
+          <td>Venture capital</td>
+          <td>Software/SaaS companies outside Silicon Valley</td>
+          <td><span class="tag tag-poor">Long shot</span></td>
+          <td>Search "Valor Ventures Atlanta"</td>
+          <td>VC, not angel; software mandate. Not a fit for a cleaning company.</td>
+        </tr>
+        <tr>
+          <td>Tech Square Ventures</td>
+          <td>Venture capital</td>
+          <td>Southeast startups, research-university spinouts</td>
+          <td><span class="tag tag-poor">Long shot</span></td>
+          <td>Search "Tech Square Ventures"</td>
+          <td>Same story — high-growth tech focus.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Outreach Plan</h2>
+    <ol>
+      <li><strong>Get investor-ready first.</strong> Have a one-page summary ready: what the business does, revenue/margins, why capital is needed (equipment, crews, expansion), and what you're offering in return (equity stake, revenue share, or debt terms). Angels and lenders both ask for this on the first call.</li>
+      <li><strong>Start with the "Better fit" rows.</strong> Call Invest Atlanta first — even if it's a loan rather than equity, it's the highest-probability capital source on this list and doesn't require giving up ownership.</li>
+      <li><strong>Talk to Karen Rands / Kugarand Capital before pitching anyone else.</strong> She specializes in getting Georgia small businesses investor-ready and can tell you honestly whether equity investors are the right tool, or whether you're better served by debt.</li>
+      <li><strong>List on Angel Investment Network (Georgia).</strong> Low effort, sector-agnostic, puts you in front of local individual investors who aren't screening for "tech" specifically.</li>
+      <li><strong>Treat the tech-only groups (ATA, Gwinnett Angels, Valor, Tech Square) as a stretch goal</strong> — only pursue if you build a tech-enabled angle (e.g., proprietary crew-scheduling software, a franchisable ops system) that gives them a growth story to underwrite.</li>
+      <li><strong>Track every contact below</strong> using the same call-list workflow you already use for vendors — status, next follow-up date, and notes per contact.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Outreach Email Template</h2>
+    <label>To</label>
+    <input type="text" id="to" placeholder="investor@example.com">
+    <div class="row">
+      <div>
+        <label>Subject</label>
+        <input type="text" id="subject" value="Investment opportunity — Final Clean Division">
+      </div>
+    </div>
+    <label>Message (edit placeholders before sending)</label>
+    <textarea id="message">Hello,
+
+My name is Saneca Mack, founder of Final Clean Division, an insured post-construction cleaning company serving builders, remodelers, and property professionals in the Atlanta metro area.
+
+We're raising capital to [expand crew capacity / add equipment / grow into new markets], and I'm reaching out because of your interest in [local Georgia businesses / small business investment].
+
+Quick snapshot:
+- [Revenue / growth figure]
+- [Years in operation]
+- [What the capital will be used for]
+- [What you're offering: equity stake / revenue share / terms]
+
+I'd welcome the chance to share more and answer any questions. Would you be open to a short call?
+
+Thank you,
+Saneca Mack
+[Phone]
+[Email]</textarea>
+    <button onclick="sendMail()">Send via Email</button>
+    <p class="hint">Fill in the "To" field and edit the bracketed placeholders, then send — this opens your email app with everything pre-filled.</p>
+  </div>
+
+</div>
+<script>
+function sendMail(){
+  var to = document.getElementById('to').value.trim();
+  var subject = encodeURIComponent(document.getElementById('subject').value);
+  var body = encodeURIComponent(document.getElementById('message').value);
+  window.location.href = "mailto:" + to + "?subject=" + subject + "&body=" + body;
+}
+</script>
+</body>
+</html>
